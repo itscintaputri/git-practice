@@ -18,3 +18,12 @@ I'm learning Git, GitHub, and software development.
 - Created my first Git repository.
 - Made my first commit.
 - Learned basic Git commands.
+
+## Branch Experiment
+
+I'm learning how Git branches work.
+
+This change is being made on my
+feature/learning-notes branch.
+
+My main branch remains unchanged.
