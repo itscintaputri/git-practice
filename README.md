@@ -26,4 +26,5 @@ I'm learning how Git branches work.
 This change is being made on my
 feature/learning-notes branch.
 
-My main branch remains unchanged.
+This feature was developed on a separate branch
+and successfully merged into main.
